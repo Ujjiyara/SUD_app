@@ -1,7 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # Wellness Pet Dashboard
 
 A gamified health and financial wellness dashboard where users take care of a virtual pet by completing real-life goals, earning points, and getting AI-personalized challenges.
