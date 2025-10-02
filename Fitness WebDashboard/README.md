@@ -2,19 +2,62 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# Wellness Pet Dashboard
 
-This contains everything you need to run your app locally.
+A gamified health and financial wellness dashboard where users take care of a virtual pet by completing real-life goals, earning points, and getting AI-personalized challenges.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1-OV50qGdxqIHTflVt6mebf1jAmSGQzNx
+## Tech Stack
 
-## Run Locally
+- **Frontend:** React 19, TypeScript
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **AI Integration:** Google Gemini API (`@google/genai`)
 
-**Prerequisites:**  Node.js
+## High-Level Overview
 
+- **Virtual Pet:** Users interact with a virtual pet whose mood and happiness reflect their wellness progress.
+- **Gamified Goals:** Complete health, financial, and social tasks to earn points and wellness coins.
+- **AI Personalization:** Get personalized goals and quizzes using Google Gemini AI.
+- **Leaderboard & Rewards:** Compete with friends, earn streaks, and redeem real-world rewards.
+- **Community & Social:** Join events, challenge friends, share achievements, and learn from curated articles.
+
+## Folder Structure
+
+- `components/` - UI components (Pet, Leaderboard, TaskList, Modals, etc.)
+- `services/` - AI service integration (Gemini)
+- `types.ts` - TypeScript types and enums
+- `constants.ts` - App constants and mock data
+
+## Running Locally
+
+**Prerequisites:** Node.js (v18+ recommended)
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Set your Gemini API key in `.env.local`:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+   The app will run at [http://localhost:3000](http://localhost:3000)
+
+## Deployment
+
+- Build for production:
+  ```bash
+  npm run build
+  ```
+- Preview production build locally:
+  ```bash
+  npm run preview
+  ```
+- Deploy the `dist/` folder to your preferred static hosting (Vercel, Netlify, GitHub Pages, etc.)
+
+## License
+
+MIT
